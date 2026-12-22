@@ -4,6 +4,14 @@
         <title>Prose Updates</title>
         <language>en</language>
         <item>
+            <title>Prose 0.16.2</title>
+            <pubDate>Tue, 22 Dec 2026 08:29:25 -0700</pubDate>
+            <sparkle:version>56</sparkle:version>
+            <sparkle:shortVersionString>0.16.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/Tha-vivid-one/prose-releases/releases/download/v0.16.2/Prose-0.16.2.dmg" sparkle:edSignature="ZKO0Fbo9XY7yb9YueLa8X63KL6GFEpe4v8poZQIhSB1VQUoqZ1iCOA7gV6/mQmynsaDLKQQXybGb1/mWMNkECg==" length="26543399" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>Prose 0.16.1</title>
             <pubDate>Tue, 22 Dec 2026 05:35:55 -0700</pubDate>
             <sparkle:version>55</sparkle:version>
